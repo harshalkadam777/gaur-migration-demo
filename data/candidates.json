@@ -432,6 +432,18 @@
     "first_seen": "2026-09-17T16:09:26.679566+00:00"
   },
   {
+    "id": "inat:348514224",
+    "source": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/348514224",
+    "observed_on": "2026-02-08",
+    "reported_at": "2026-04-09T22:18:58+05:30",
+    "source_quality": "needs_id",
+    "source_license": "cc-by-nc",
+    "location_obscured": true,
+    "species": "Bos gaurus",
+    "first_seen": "2026-11-23T12:33:20.404214+00:00"
+  },
+  {
     "id": "inat:349212528",
     "source": "iNaturalist",
     "url": "https://www.inaturalist.org/observations/349212528",
