@@ -1,15 +1,15 @@
 {
   "state": "ok",
-  "attempted_at": "2026-12-07T13:18:46.820045+00:00",
+  "attempted_at": "2026-12-14T19:08:17.168128+00:00",
   "sources": [
     {
       "source": "inaturalist",
       "state": "ok",
-      "fetched": 67,
-      "new": 0,
-      "checked_at": "2026-12-07T13:18:46.820041+00:00"
+      "fetched": 68,
+      "new": 1,
+      "checked_at": "2026-12-14T19:08:17.168123+00:00"
     }
   ],
-  "last_success_at": "2026-12-07T13:18:46.820046+00:00",
-  "candidate_count": 67
+  "last_success_at": "2026-12-14T19:08:17.168129+00:00",
+  "candidate_count": 68
 }
